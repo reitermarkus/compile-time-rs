@@ -4,7 +4,7 @@ name: CI
 
 jobs:
   ci:
-    uses: reitermarkus/.github/.github/workflows/cargo-build-publish.yml@fe8da4305b53463ed3c7272e8b8e190fef3fe1c3 # main
+    uses: reitermarkus/.github/.github/workflows/cargo-build-publish.yml@8af2953d52e4cd351c7e1790fdee374fb31bb96a # main
     with:
       build_target: x86_64-unknown-linux-gnu,x86_64-pc-windows-msvc,aarch64-apple-darwin
       publish: false
